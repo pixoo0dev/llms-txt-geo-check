@@ -1,0 +1,47 @@
+{
+  "name": "llms-txt-geo-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit any website for /llms.txt, /llms-full.txt, AI crawler rules (OAI-SearchBot, PerplexityBot, ClaudeBot, Bingbot), sitemap.xml, Schema.org JSON-LD, and GEO readiness (0-100 score).",
+  "type": "module",
+  "bin": {
+    "llms-txt-geo-check": "./bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/audit.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./bin/cli.js https://pixoo.dev"
+  },
+  "keywords": [
+    "llms-txt",
+    "geo",
+    "generative-engine-optimization",
+    "ai-seo",
+    "chatgpt-search",
+    "perplexity",
+    "schema-org",
+    "robots-txt",
+    "seo-audit",
+    "cli",
+    "nextjs"
+  ],
+  "author": "Ahmed (pixoo.dev) <hello@pixoo.dev>",
+  "license": "MIT",
+  "homepage": "https://pixoo.dev/tools/llms-txt-checker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixoo0dev/llms-txt-geo-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pixoo0dev/llms-txt-geo-check/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
